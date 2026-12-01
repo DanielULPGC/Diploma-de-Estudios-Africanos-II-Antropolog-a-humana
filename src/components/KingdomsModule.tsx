@@ -388,6 +388,42 @@ export function KingdomsModule({ onSendToSeminar }: KingdomsModuleProps) {
                 <dd className="font-mono text-xs font-medium text-ink m-0">{active.pat}</dd>
               </div>
             </dl>
+            <dl className="grid grid-cols-1 gap-3 pt-3 border-t border-hairline m-0">
+              <div className="flex flex-col gap-0.5">
+                <dt className="font-mono text-[11px] text-ochre font-medium">
+                  Periodización y cronología interna
+                </dt>
+                <dd className="text-xs leading-relaxed text-ink m-0">{active.chronologyDetail}</dd>
+              </div>
+              <div className="flex flex-col gap-0.5">
+                <dt className="font-mono text-[11px] text-ink-muted">
+                  Evidencia arqueológica y material
+                </dt>
+                <dd className="text-xs leading-relaxed text-ink m-0">
+                  {active.archaeologicalEvidence}
+                </dd>
+              </div>
+              <div className="flex flex-col gap-0.5">
+                <dt className="font-mono text-[11px] text-ink-muted">
+                  Fuentes primarias contrastadas
+                </dt>
+                <dd className="text-xs leading-relaxed text-ink m-0">{active.primarySources}</dd>
+              </div>
+              <div className="flex flex-col gap-0.5">
+                <dt className="font-mono text-[11px] text-lapis font-medium">
+                  Debate historiográfico actual
+                </dt>
+                <dd className="text-xs leading-relaxed text-ink m-0">
+                  {active.historiographicalDebate}
+                </dd>
+              </div>
+              <div className="flex flex-col gap-0.5 pt-2 border-t border-hairline">
+                <dt className="font-mono text-[11px] text-ink-muted">Bibliografía específica</dt>
+                <dd className="font-mono text-[11px] leading-relaxed text-ink-muted m-0">
+                  {active.keyReference}
+                </dd>
+              </div>
+            </dl>
             {onSendToSeminar && (
               <div className="pt-2 border-t border-hairline">
                 <button

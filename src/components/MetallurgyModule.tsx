@@ -364,11 +364,38 @@ export function MetallurgyModule() {
         </div>
 
         <div
-          className="bg-paper border-t-2 border-t-rule p-5 flex flex-col gap-2"
+          className="bg-paper border-t-2 border-t-rule p-5 flex flex-col gap-3.5"
           aria-live="polite"
         >
           <div className="font-mono text-xs font-medium text-ochre">{activeArch.kicker}</div>
-          <p className="text-sm leading-relaxed text-ink max-w-4xl">{activeArch.text}</p>
+          <p className="text-sm leading-relaxed text-ink max-w-4xl m-0">{activeArch.text}</p>
+          <dl className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-3 border-t border-hairline m-0">
+            <div className="flex flex-col gap-1">
+              <dt className="font-mono text-[11px] text-ink-muted">Datación y estratigrafía</dt>
+              <dd className="text-xs leading-relaxed text-ink m-0">
+                {activeArch.datingAndStratigraphy}
+              </dd>
+            </div>
+            <div className="flex flex-col gap-1">
+              <dt className="font-mono text-[11px] text-ink-muted">
+                Arqueometría y cultura material
+              </dt>
+              <dd className="text-xs leading-relaxed text-ink m-0">
+                {activeArch.archaeometryAndMaterial}
+              </dd>
+            </div>
+            <div className="flex flex-col gap-1">
+              <dt className="font-mono text-[11px] text-lapis font-medium">
+                Organización socio-política
+              </dt>
+              <dd className="text-xs leading-relaxed text-ink m-0">
+                {activeArch.socialOrganization}
+              </dd>
+            </div>
+          </dl>
+          <p className="font-mono text-[11px] text-ink-muted pt-2 border-t border-hairline m-0">
+            Referencia arqueológica clave: {activeArch.keyReference}
+          </p>
         </div>
       </div>
     </section>

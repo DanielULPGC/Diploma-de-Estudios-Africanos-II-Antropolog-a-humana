@@ -12,6 +12,7 @@ import {
   type TaxonPaleo,
 } from '../../data/atlasPaleo';
 import { getTaxonImage, INSTITUTIONAL_MEDIA } from '../../data/taxonImages';
+import { getTaxonScientificProfile } from '../../data/taxonScientificProfiles';
 import { useLightbox } from '../LightboxContext';
 
 type TimeWindow = 'all' | 'hominin' | 'homo';
@@ -25,6 +26,7 @@ export function TaxonDossierCard({ taxon }: { taxon: TaxonPaleo }) {
   const clado = ATLAS_CLADOS[taxon.c];
   const region = ATLAS_REGIONES[taxon.region];
   const image = getTaxonImage(taxon.id, taxon.c);
+  const scientificProfile = getTaxonScientificProfile(taxon.id);
   const { openSingle } = useLightbox();
 
   const handleOpenLightbox = (opener: HTMLElement | null) => {
@@ -147,8 +149,59 @@ export function TaxonDossierCard({ taxon }: { taxon: TaxonPaleo }) {
           </div>
         )}
 
+        {scientificProfile && (
+          <div className="pt-3 border-t border-hairline flex flex-col gap-3">
+            <div className="font-mono text-[11px] font-semibold text-ochre tracking-wide">
+              Ficha científica ampliada · Anatomía, geocronología y debate
+            </div>
+
+            <div className="flex flex-col gap-0.5">
+              <dt className="font-mono text-[11px] text-ink-muted">Holotipo y fósiles clave</dt>
+              <dd className="text-xs leading-relaxed text-ink m-0">
+                {scientificProfile.holotipoYFosiles}
+              </dd>
+            </div>
+
+            <div className="flex flex-col gap-0.5">
+              <dt className="font-mono text-[11px] text-ink-muted">
+                Capacidad craneal y morfología diagnóstica
+              </dt>
+              <dd className="text-xs leading-relaxed text-ink m-0">
+                {scientificProfile.morfologiaYCapacidad}
+              </dd>
+            </div>
+
+            <div className="flex flex-col gap-0.5">
+              <dt className="font-mono text-[11px] text-ink-muted">
+                Datación, paleoambiente y dieta
+              </dt>
+              <dd className="text-xs leading-relaxed text-ink m-0">
+                {scientificProfile.datacionYAmbiente}
+              </dd>
+            </div>
+
+            <div className="flex flex-col gap-0.5">
+              <dt className="font-mono text-[11px] text-ink-muted">
+                Cultura material y conducta
+              </dt>
+              <dd className="text-xs leading-relaxed text-ink m-0">
+                {scientificProfile.culturaMaterial}
+              </dd>
+            </div>
+
+            <div className="flex flex-col gap-0.5">
+              <dt className="font-mono text-[11px] text-lapis font-medium">
+                Debate científico actual
+              </dt>
+              <dd className="text-xs leading-relaxed text-ink m-0">
+                {scientificProfile.debateCientifico}
+              </dd>
+            </div>
+          </div>
+        )}
+
         {taxon.etimologia && (
-          <div className="flex flex-col gap-0.5">
+          <div className="flex flex-col gap-0.5 pt-2 border-t border-hairline">
             <dt className="font-mono text-[11px] text-ink-muted">Etimología</dt>
             <dd className="text-xs leading-relaxed text-ink m-0">{taxon.etimologia}</dd>
           </div>
@@ -211,11 +264,17 @@ export function AtlasChronologyView({
       if (windowScale === 'homo' && t.hasta > 3.2) return false;
       if (q) {
         const reg = ATLAS_REGIONES[t.region]?.nombre.toLowerCase() ?? '';
+        const prof = getTaxonScientificProfile(t.id);
         const match =
           t.n.toLowerCase().includes(q) ||
           t.nota.toLowerCase().includes(q) ||
           reg.includes(q) ||
-          (t.etimologia?.toLowerCase().includes(q) ?? false);
+          (t.etimologia?.toLowerCase().includes(q) ?? false) ||
+          (prof
+            ? `${prof.holotipoYFosiles} ${prof.morfologiaYCapacidad} ${prof.datacionYAmbiente} ${prof.culturaMaterial} ${prof.debateCientifico}`
+                .toLowerCase()
+                .includes(q)
+            : false);
         if (!match) return false;
       }
       return true;

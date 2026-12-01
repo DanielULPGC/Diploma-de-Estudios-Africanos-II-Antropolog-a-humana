@@ -351,6 +351,38 @@ export function OriginsModule() {
                 <dd className="font-mono text-xs font-medium text-ink m-0">{active.imp}</dd>
               </div>
             </dl>
+            <dl className="grid grid-cols-1 gap-3 pt-3 border-t border-hairline m-0">
+              <div className="flex flex-col gap-0.5">
+                <dt className="font-mono text-[11px] text-ochre font-medium">
+                  Geocronología y datación
+                </dt>
+                <dd className="text-xs leading-relaxed text-ink m-0">{active.datingMethod}</dd>
+              </div>
+              <div className="flex flex-col gap-0.5">
+                <dt className="font-mono text-[11px] text-ink-muted">
+                  Especímenes / evidencia diagnóstica
+                </dt>
+                <dd className="text-xs leading-relaxed text-ink m-0">{active.keySpecimens}</dd>
+              </div>
+              <div className="flex flex-col gap-0.5">
+                <dt className="font-mono text-[11px] text-ink-muted">
+                  Paleoecología y corredores climáticos
+                </dt>
+                <dd className="text-xs leading-relaxed text-ink m-0">{active.paleoecology}</dd>
+              </div>
+              <div className="flex flex-col gap-0.5">
+                <dt className="font-mono text-[11px] text-lapis font-medium">
+                  Debate científico actual
+                </dt>
+                <dd className="text-xs leading-relaxed text-ink m-0">{active.scientificDebate}</dd>
+              </div>
+              <div className="flex flex-col gap-0.5 pt-2 border-t border-hairline">
+                <dt className="font-mono text-[11px] text-ink-muted">Referencia primaria</dt>
+                <dd className="font-mono text-[11px] leading-relaxed text-ink-muted m-0">
+                  {active.primaryRef}
+                </dd>
+              </div>
+            </dl>
           </aside>
         </div>
 

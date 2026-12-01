@@ -111,6 +111,11 @@ export interface OriginMilestone {
   evid: string;
   imp: string;
   ka: number;
+  datingMethod: string;
+  keySpecimens: string;
+  paleoecology: string;
+  scientificDebate: string;
+  primaryRef: string;
 }
 
 export const ORIGINS_ORDER: OriginId[] = [
@@ -133,6 +138,16 @@ export const ORIGINS_DATA: Record<OriginId, OriginMilestone> = {
     evid: 'Cráneos + industria lítica MSA',
     imp: 'Modelo multirregional panafricano',
     ka: 300,
+    datingMethod:
+      'Termoluminiscencia (TL) sobre sílex quemado (315 ± 34 ka) combinada con datación directa ESR/U-series recalculada en el diente de Irhoud 3 (286 ± 32 ka).',
+    keySpecimens:
+      'Irhoud 1 y 2 (cráneos), Irhoud 3 (mandíbula juvenil), Irhoud 10 (cara y mandíbula) e Irhoud 11 (al menos 5 individuos), asociados a puntas Levallois de sílex.',
+    paleoecology:
+      'Estepa abierta magrebí durante una fase húmeda del «Sáhara Verde» (MIS 9), con corredores fluviales y lacustres que conectaban el Magreb con el Sahel y África Oriental.',
+    scientificDebate:
+      'Confirma que la globularización del encéfalo fue un proceso tardío respecto a la modernización facial y respalda el modelo de «tallo débilmente estructurado» panafricano (Scerri et al., 2018; Ragsdale et al., 2023).',
+    primaryRef:
+      'Hublin et al. (2017), Nature 546, 289–292; Richter et al. (2017), Nature 546, 293–296.',
   },
   florisbad: {
     id: 'florisbad',
@@ -145,6 +160,16 @@ export const ORIGINS_DATA: Record<OriginId, OriginMilestone> = {
     evid: 'Cráneo de transición + puntas líticas',
     imp: 'Evolución paralela Norte–Sur',
     ka: 260,
+    datingMethod:
+      'Datación directa por Resonancia de Espín Electrónico (ESR) sobre el tercer molar superior (259 ± 35 ka) y OSL en los sedimentos del manantial.',
+    keySpecimens:
+      'Florisbad 1 (hueso frontal, porción facial derecha y M3 superior; capacidad craneal estimada ~1.280–1.400 cm³) junto a fauna extinta de pradera y artefactos MSA.',
+    paleoecology:
+      'Manantial termal rodeado de praderas semiáridas del interior sudafricano (Karoo/Highveld), punto de agregación estacional de ungulados y grupos cazadores-recolectores.',
+    scientificDebate:
+      'Algunos autores lo mantuvieron históricamente como Homo helmei, pero el consenso actual lo interpreta como representante austral de los primeros H. sapiens arcaicos en evolución en mosaico.',
+    primaryRef:
+      'Grün et al. (1996), Nature 382, 500–501; Scerri et al. (2018), Trends in Ecology & Evolution 33(8), 582–594.',
   },
   omo: {
     id: 'omo',
@@ -157,6 +182,16 @@ export const ORIGINS_DATA: Record<OriginId, OriginMilestone> = {
     evid: 'Esqueleto Omo I (edad mínima ≥233 ka)',
     imp: 'Consolidación morfológica moderna',
     ka: 233,
+    datingMethod:
+      'Datación 40Ar/39Ar y huella geoquímica de vidrio volcánico en la toba KHS (correlacionada con la erupción explosiva del volcán Shala: edad mínima 233 ± 22 ka).',
+    keySpecimens:
+      'Omo I (esqueleto parcial con bóveda craneal alta y globular, mentón óseo presente y postcráneo moderno) en contraste con Omo II (calota más robusta de la misma formación).',
+    paleoecology:
+      'Llanura deltaica y aluvial del bajo valle del Omo durante fases húmedas interglaciares del Rift etíope (MIS 7), con acceso a recursos fluviales y de sabana.',
+    scientificDebate:
+      'La diferencia morfológica entre Omo I y Omo II —y la cercanía temporal con Herto (~160 ka)— evidencia que poblaciones con grados distintos de modernidad anatómica convivieron simultáneamente en África Oriental.',
+    primaryRef:
+      'Vidal et al. (2022), Nature 601, 579–583; McDougall, Brown & Fleagle (2005), Nature 433, 733–736.',
   },
   blombos: {
     id: 'blombos',
@@ -169,6 +204,16 @@ export const ORIGINS_DATA: Record<OriginId, OriginMilestone> = {
     evid: 'Ocre grabado (~77 ka) + dibujo (~73 ka)',
     imp: 'Modernidad conductual temprana',
     ka: 85,
+    datingMethod:
+      'Luminiscencia ópticamente estimulada (OSL) en granos individuales de cuarzo, TL en silcreta tratada térmicamente y series de uranio (U-Th) en costras estalagmíticas.',
+    keySpecimens:
+      'Bloques de ocre grabado SAM-AA 8937 y 8938 (~77 ka), lasca de silcreta L13 con trazos cruzados en ocre (~73 ka), >60 cuentas de Nassarius kraussianus, puntas bifaciales Still Bay y kits de pigmento en conchas de Haliotis midae (~100 ka).',
+    paleoecology:
+      'Cueva litoral sobre el océano Índico (Cabo Occidental): la explotación sistemática de moluscos marinos, pescado y ácidos grasos omega-3 proporcionó estabilidad demográfica y redes de intercambio costero.',
+    scientificDebate:
+      'Desmontó definitivamente la tesis de la «Revolución del Paleolítico Superior europeo (~40 ka)», probando que el pensamiento simbólico, el tratamiento térmico de la piedra y el adorno personal maduraron en África durante la MSA.',
+    primaryRef:
+      'Henshilwood et al. (2011), Science 334, 219–222; Henshilwood et al. (2018), Nature 562, 115–118.',
   },
   ooa: {
     id: 'ooa',
@@ -181,6 +226,16 @@ export const ORIGINS_DATA: Record<OriginId, OriginMilestone> = {
     evid: 'Genómica comparada global',
     imp: 'Unidad biológica de la humanidad',
     ka: 60,
+    datingMethod:
+      'Relojes moleculares calibrados con ADN antiguo, coalescencia genómica (PSMC/MSMC), dataciones OSL/U-Th de dispersiones tempranas (Skhul/Qafzeh ~120–90 ka; Madjedbebe, Australia ~65 ka).',
+    keySpecimens:
+      'Linajes mitocondriales L3 (y sus derivados no africanos M y N), cromosoma Y CT/DE/CF y segmentos de introgresión neandertal (~1,8–2,4 % en Eurasia, ~49–45 ka) y denisovana (~3–5 % en Oceanía).',
+    paleoecology:
+      'Apertura intermitente de corredores verdes en la península arábiga y el Levante (MIS 5 y MIS 4/3) junto a adaptaciones costeras a lo largo del litoral del océano Índico.',
+    scientificDebate:
+      'Se distingue hoy entre dispersiones tempranas demográficamente minoritarias (~180–90 ka en Misliya, Apidima y Qafzeh) y la gran expansión principal (~60–50 ka) de la que desciende la casi totalidad de las poblaciones no africanas actuales, además de retroflujos posteriores hacia África.',
+    primaryRef:
+      'Nielsen et al. (2017), Nature 541, 302–310; Ragsdale et al. (2023), Nature 617, 755–763.',
   },
 };
 
@@ -294,6 +349,10 @@ export interface ArchSite {
   categoryTone: 'ochre' | 'lapis' | 'forest';
   kicker: string;
   text: string;
+  datingAndStratigraphy: string;
+  archaeometryAndMaterial: string;
+  socialOrganization: string;
+  keyReference: string;
 }
 
 export const ARCH_SITES: ArchSite[] = [
@@ -307,6 +366,14 @@ export const ARCH_SITES: ArchSite[] = [
     categoryTone: 'ochre',
     kicker: 'Expediente arqueológico · Cultura Nok (Nigeria, c. 1500 a. C. – 1 d. C.)',
     text: 'Documentada sistemáticamente por el Proyecto Nok de Fráncfort en el centro de Nigeria (con fase inicial ~1500–900 a. C. y apogeo escultórico y siderúrgico ~900–400 a. C.), la cultura Nok produjo esculturas huecas de terracota junto con fundición de hierro en hornos de chimenea, refutando la vieja tesis colonial difusionista.',
+    datingAndStratigraphy:
+      'Más de 100 dataciones radiocarbónicas AMS y termoluminiscencia del Proyecto Nok (Goethe-Universität Frankfurt): Nok Temprano (~1500–900 a. C.), Nok Medio (~900–400 a. C., apogeo) y Nok Tardío (~400 a. C. – 1 d. C.).',
+    archaeometryAndMaterial:
+      'Análisis petrográficos prueban arcillas homogéneas procedentes de fuentes compartidas a lo largo de cientos de kilómetros; hornos de reducción directa con toberas de arcilla (~700–500 a. C.) y macrorrestos de mijo perla (Pennisetum glaucum) y caupí.',
+    socialOrganization:
+      'Red de aldeas agrícolas descentralizadas sin grandes palacios, integradas por rituales comunitarios y depósitos deliberados de terracotas en fosas ceremoniales.',
+    keyReference:
+      'Breunig, P. (Ed.). (2014). Nok: African Sculpture in Archaeological Context. Fráncfort: Africa Magna Verlag.',
   },
   {
     id: 'jenne',
@@ -318,6 +385,14 @@ export const ARCH_SITES: ArchSite[] = [
     categoryTone: 'lapis',
     kicker: 'Expediente arqueológico · Jenné-Jeno (Malí, c. 250 a. C. – 1400 d. C.)',
     text: 'Excavada por Susan y Roderick McIntosh, esta gran aglomeración urbana del delta interior del Níger alcanzó decenas de miles de habitantes organizados en barrios especializados (herreros, alfareros, pescadores) sin indicios de palacios, murallas represivas ni tumbas reales monumentales: un ejemplo clásico de urbanismo heterárquico.',
+    datingAndStratigraphy:
+      'Cuatro fases estratigráficas fechadas por 14C desde ~250 a. C. hasta su abandono gradual hacia 1400 d. C. en favor de la cercana ciudad islámica de Djenné; tell principal de 33 ha rodeado por >65 montículos satélites.',
+    archaeometryAndMaterial:
+      'Escorias de hierro y cobre desde los niveles más antiguos (importado el mineral desde >50 km), arroz africano domesticado (Oryza glaberrima), cuentas de vidrio del Mediterráneo/Índico y estatuillas de terracota en contextos domésticos.',
+    socialOrganization:
+      'Modelo paradigmático de heterarquía urbana: especialización corporativa en clústeres de montículos que gestionaban excedentes agrícolas, pesca y forja mediante reciprocidad ritual en lugar de coerción estatal centralizada.',
+    keyReference:
+      'McIntosh, S. K. (Ed.). (1995). Excavations at Jenné-Jeno, Hambarketolo, and Kaniana; McIntosh, R. J. (2005). Ancient Middle Niger.',
   },
   {
     id: 'igbo',
@@ -329,6 +404,14 @@ export const ARCH_SITES: ArchSite[] = [
     categoryTone: 'ochre',
     kicker: 'Expediente arqueológico · Igbo-Ukwu (Nigeria, siglos IX–X d. C.)',
     text: 'Los hallazgos funerarios y santuarios de Igbo-Ukwu revelaron un control metalúrgico diferenciado: bronce plomado (aleación de cobre, estaño y plomo) fundido a la cera perdida para vasijas y ornamentos de extraordinario detalle, frente a cobre puro forjado para piezas martilladas, junto a cuentas de vidrio de intercambio a larga distancia y símbolos de autoridad ritual (Eze Nri) muy anteriores al comercio atlántico.',
+    datingAndStratigraphy:
+      'Tres complejos excavados por Thurstan Shaw (1959–1964): Igbo Isaiah (tesoro ritual), Igbo Richard (cámara funeraria de un dignatario) e Igbo Jonah (fosa de depósito), datados por 14C en los siglos IX–X d. C.',
+    archaeometryAndMaterial:
+      'Espectrometría metálica e isótopos de plomo (Craddock; Chikwendu et al.) evidencian conocimiento técnico preciso de las aleaciones (Cu-Sn-Pb para colada compleja vs. Cu puro para forja) y explotación probable de minas locales del valle de Benue junto a >165.000 cuentas de vidrio y cornalina.',
+    socialOrganization:
+      'Autoridad político-ritual no militarizada (asociada a la tradición sagrada del Eze Nri igbo), legitimada mediante redistribución ceremonial, marfil y control de redes de intercambio hacia el Sáhara.',
+    keyReference:
+      'Shaw, T. (1970). Igbo-Ukwu: An Account of Archaeological Discoveries in Eastern Nigeria. Londres: Faber & Faber.',
   },
   {
     id: 'mapungubwe',
@@ -340,6 +423,14 @@ export const ARCH_SITES: ArchSite[] = [
     categoryTone: 'forest',
     kicker: 'Expediente arqueológico · Mapungubwe (Sudáfrica, c. 1075–1290 d. C.)',
     text: 'En la confluencia de los ríos Shashe y Limpopo, la élite ocupó la cima de la colina (separación espacial de clase), enterrando a sus gobernantes con objetos de oro laminado como el célebre rinoceronte de oro. Constituye el precursor inmediato del Gran Zimbabue y demuestra la profunda antigüedad estatal en África Austral.',
+    datingAndStratigraphy:
+      'Secuencia regional K2 (1000–1220 d. C.) → Mapungubwe (1220–1290 d. C.) calibrada por 14C y tipología de cuentas de vidrio (series Zhizo, K2 y Mapungubwe Oblate); colapso hacia 1290 ligado a cambios climáticos y desplazamiento del comercio hacia el norte.',
+    archaeometryAndMaterial:
+      'Láminas de oro de alta pureza martilladas sobre núcleos de madera con diminutos clavos de oro (rinoceronte, cetro y cuenco), cerámica bruñida fina, husos textiles y porcelana celadón china procedente del comercio con el litoral suajili.',
+    socialOrganization:
+      'Primera sociedad estatal estratificada de África Austral: cristalización del «patrón Zimbabue» con segregación topográfica (rey sagrado en la acrópolis de arenisca, población común en el valle) y monopolio de marfil y oro.',
+    keyReference:
+      'Huffman, T. N. (2009). Mapungubwe and Great Zimbabwe: The origin and spread of social complexity in southern Africa. Journal of Anthropological Archaeology, 28(1), 37–54.',
   },
 ];
 
@@ -357,6 +448,11 @@ export interface KingdomProfile {
   inst: string;
   pat: string;
   seminarFocus: string;
+  chronologyDetail: string;
+  archaeologicalEvidence: string;
+  primarySources: string;
+  historiographicalDebate: string;
+  keyReference: string;
 }
 
 export const KINGDOMS_ORDER: KingdomId[] = [
@@ -393,6 +489,16 @@ export const KINGDOMS_DATA: Record<KingdomId, KingdomProfile> = {
     pat: 'Pirámides de Meroe y Jebel Barkal',
     seminarFocus:
       'el contraste entre las inscripciones egipcias/clásicas sobre Nubia, los textos en alfasilabario meroítico (fonéticamente leídos pero de lengua parcialmente comprendida) y los complejos siderúrgicos y piramidales de Meroe',
+    chronologyDetail:
+      'Fase Napata (c. 1070–300 a. C., con gobierno sobre Egipto en la Dinastía XXV, c. 747–656 a. C.) y Fase Meroe (c. 300 a. C. – 350 d. C.), hasta la fragmentación política y la expedición aksumita de Ezana.',
+    archaeologicalEvidence:
+      'Más de 200 pirámides empinadas en Begrawiya, el-Kurru y Nuri; templos de Amón y Apedemak (Naqa y Musawwarat es-Sufra); grandes complejos de hornos de hierro y escoriales urbanos en Meroe.',
+    primarySources:
+      'Estela de la Victoria de Piankhi (Jebel Barkal, c. 728 a. C.), inscripciones en alfasilabario meroítico (cursivo y jeroglífico), y referencias clásicas en Heródoto, Estrabón (tratado de Samos con la kandake Amanirenas) y Plinio.',
+    historiographicalDebate:
+      'La arqueología sudanesa moderna ha superado el «egiptocentrismo» que trataba a Kush como copia periférica de Egipto, demostrando su filiación lingüística nilo-sahariana (Rilly, 2007) y su originalidad religiosa y política.',
+    keyReference:
+      'Török, L. (1997). The Kingdom of Kush; Edwards, D. N. (2004). The Nubian Past; Rilly, C. (2007). La langue du royaume de Méroé.',
   },
   aksum: {
     id: 'aksum',
@@ -409,6 +515,16 @@ export const KINGDOMS_DATA: Record<KingdomId, KingdomProfile> = {
     pat: 'Estelas monolíticas gigantes de Aksum',
     seminarFocus:
       "las estelas trilingües en ge'ez, sabeo y griego y la numismática aksumita frente a la arqueología portuaria de Adulis y la memoria eclesiástica etíope",
+    chronologyDetail:
+      'Proto-Aksum (c. 150 a. C. – 100 d. C.), apogeo imperial y numismático (c. 270–610 d. C., reinados de Endubis, Ezana y Kaleb) y repliegue hacia las tierras altas interiores (siglos VII–X).',
+    archaeologicalEvidence:
+      'Estelas monolíticas de granito de hasta 33 m (la mayor caída de la Antigüedad), complejos palaciegos como Dungur y Ta\'akha Maryam, almacenes portuarios de Adulis y series monetarias con la transición del disco lunar precristiano a la cruz cristiana (~340 d. C.).',
+    primarySources:
+      'Inscripciones trilingües de Ezana (ge\'ez, sudarábigo y griego), Periplo del Mar Eritreo (siglo I d. C.), Topografía Cristiana de Cosmas Indicopleustes (siglo VI) y los Evangelios de Garima (datados por 14C en los siglos V–VI).',
+    historiographicalDebate:
+      'El hallazgo de asentamientos preaksumitas locales (Yeha, Beta Samati) y las dataciones tempranas de los Evangelios de Garima demuestran la raíz africana autóctona del Estado aksumita más allá de los antiguos modelos de colonización sudarábiga.',
+    keyReference:
+      'Phillipson, D. W. (2012). Foundations of an African Civilisation: Aksum and the Northern Horn, 1000 BC–AD 1300.',
   },
   mali: {
     id: 'mali',
@@ -425,6 +541,16 @@ export const KINGDOMS_DATA: Record<KingdomId, KingdomProfile> = {
     pat: 'Mezquita de Djinguereber y manuscritos de Sankoré',
     seminarFocus:
       'la epopeya oral de Sundiata transmitida por los jeliw frente a relatos de viajeros árabes (Ibn Battuta, Al-Umari), crónicas de Tombuctú y excavaciones del valle del Níger',
+    chronologyDetail:
+      'Consolidación bajo Sundiata Keita (c. 1235), cenit imperial y diplomático bajo Mansa Musa (1312–1337, peregrinación a La Meca en 1324–1325) y Mansa Sulayman (1341–1360), seguido del ascenso de Songhay en el siglo XV.',
+    archaeologicalEvidence:
+      'Arquitectura monumental en adobe (banco) de estilo sudano-saheliano (Djinguereber, Sankoré), redes urbanas del Níger medio, pesos de latón y vidrio para el oro, y cientos de miles de manuscritos conservados en bibliotecas familiares de Tombuctú.',
+    primarySources:
+      'Testimonios directos de Ibn Battuta (1352–1353), enciclopedia de Al-Umari (c. 1340), crónica de Ibn Jaldún, el Atlas Catalán de Abraham Cresques (1375), los Tarikh de Tombuctú (siglo XVII) y la tradición oral mandinga (Epopeya de Sundiata).',
+    historiographicalDebate:
+      'Debate metodológico sobre la localización exacta de la capital imperial (Niani vs. otros núcleos del Níger alto, Fauvelle 2018) y sobre la lectura histórica crítica de la Carta de Manden como corpus oral vivo reelaborado generacionalmente.',
+    keyReference:
+      'Levtzion, N. (1973). Ancient Ghana and Mali; Fauvelle, F.-X. (2018). El rinoceronte de oro; Gomez, M. A. (2018). African Dominion.',
   },
   zimbabwe: {
     id: 'zimbabwe',
@@ -441,6 +567,16 @@ export const KINGDOMS_DATA: Record<KingdomId, KingdomProfile> = {
     pat: 'Gran Recinto y aves talladas en esteatita',
     seminarFocus:
       'la refutación arqueológica del mito colonial no africano mediante estratigrafía local, cerámica shona, genealogías orales y bienes importados del Índico',
+    chronologyDetail:
+      'Ocupación inicial (siglos XI–XII), gran expansión arquitectónica y comercial (c. 1250–1450 d. C., población estimada de 10.000–18.000 habitantes) y transición política hacia los Estados sucesores de Mutapa y Torwa (Khami).',
+    archaeologicalEvidence:
+      'Complejo de la Colina, Gran Recinto (muro perimetral de 255 m y 11 m de alto en sillares de granito exfoliado en seco) y Torre Cónica; ocho aves talladas en esteatita, lingotes de cobre en cruz, moneda de Kilwa y porcelana china Ming y persa.',
+    primarySources:
+      'Excavaciones estratigráficas de David Randall-MacIver (1906) y Gertrude Caton-Thompson (1929), trabajos arqueológicos zimbabuenses contemporáneos (Pwiti, Chirikure), tradiciones orales shona y crónicas portuguesas sobre el oro de Monomotapa.',
+    historiographicalDebate:
+      'Constituye el caso paradigmático de censura arqueológica colonial (el régimen de Rodesia prohibió hasta 1980 afirmar su origen africano); investigaciones recientes (Chirikure et al.) revisan además los modelos de sucesión lineal Mapungubwe → Gran Zimbabue proponiendo redes multipolares.',
+    keyReference:
+      'Caton-Thompson, G. (1931). The Zimbabwe Culture; Pikirayi, I. (2001). The Zimbabwe Culture; Chirikure, S. (2020). Great Zimbabwe.',
   },
   benin: {
     id: 'benin',
@@ -457,6 +593,16 @@ export const KINGDOMS_DATA: Record<KingdomId, KingdomProfile> = {
     pat: 'Placas de bronce de Benín y red de murallas Iya',
     seminarFocus:
       'el archivo iconográfico en bronce y la tradición oral de la corte del Oba frente a las crónicas europeas tempranas y el levantamiento arqueológico de las murallas Iya',
+    chronologyDetail:
+      'Periodo de los Ogiso (c. 900–1170), fundación de la dinastía Eweka (c. 1180–1200), gran reforma urbana y militar de Oba Ewuare (c. 1440–1473), diplomacia atlántica (siglos XV–XIX) y destrucción/saqueo británico de 1897.',
+    archaeologicalEvidence:
+      'Red de murallas y fosos de tierra Iya (~16.000 km acumulados en el territorio edo, levantados por Patrick Darling), más de 900 placas narrativas y cabezas reales fundidas a la cera perdida por el gremio Igun Eronmwon con latón de alta precisión metalúrgica.',
+    primarySources:
+      'Iconografía histórica de las placas de palacio y memoria oral edo, relatos de Duarte Pacheco Pereira (c. 1505), embajadas a Lisboa, grabados y descripciones de Olfert Dapper (1668) y archivos del saqueo de 1897.',
+    historiographicalDebate:
+      'Epicentro del debate ético y jurídico contemporáneo sobre la restitución del patrimonio cultural africano (informe Sarr–Savoy 2018; acuerdos de devolución de Alemania, Reino Unido y museos universitarios a Nigeria desde 2021–2025).',
+    keyReference:
+      'Ben-Amos, P. (1995). The Art of Benin; Hicks, D. (2020). The Brutish Museums; Green, T. (2019). A Fistful of Shells.',
   },
   swahili: {
     id: 'swahili',
@@ -473,6 +619,16 @@ export const KINGDOMS_DATA: Record<KingdomId, KingdomProfile> = {
     pat: 'Ruinas de Kilwa Kisiwani y arquitectura coralina',
     seminarFocus:
       'la lingüística bantú del kiswahili y la estratigrafía urbana coralina frente a la Crónica de Kilwa y los relatos de viajeros árabes del Índico',
+    chronologyDetail:
+      'Núcleos pesqueros y ferríferos bantúes (siglos VI–IX, cerámica Tana/TIW), islamización y urbanismo en piedra coralina (c. 1000–1500, auge de Kilwa, Shanga, Gede, Lamu y Mombasa) hasta la irrupción naval portuguesa tras 1498.',
+    archaeologicalEvidence:
+      'Palacio de Husuni Kubwa y Gran Mezquita de Kilwa Kisiwani en coral Porites tallado, acuñación local de monedas de cobre y plata por sultanes de Kilwa, cerámica Tana local junto a loza islámica esgrafiada y porcelana Song/Ming.',
+    primarySources:
+      'Crónica de Kilwa (versión árabe y portuguesa de João de Barros), descripción de Ibn Battuta (1331, quien elogió Kilwa como «una de las ciudades más bellas»), y análisis lingüístico del kiswahili (gramática bantú con léxico comercial árabe).',
+    historiographicalDebate:
+      'El estudio paleogenómico de Brielle et al. (2023, Nature) sobre 80 individuos medievales confirmó el consenso arqueológico de Horton y Wynne-Jones: civilización enraizada en linajes maternos africanos (~90 %+) con alianzas comerciales y matrimoniales persas/árabes en el Índico.',
+    keyReference:
+      'Horton, M., & Middleton, J. (2000). The Swahili; Wynne-Jones, S., & LaViolette, A. (Eds.). (2018). The Swahili World; Brielle et al. (2023), Nature 615, 866–873.',
   },
 };
 
