@@ -72,7 +72,7 @@ const PLANT_SPECIMENS: PlantSpecimenCard[] = [
     primate: 'Pan troglodytes schweinfurthii',
     imageSrc: vernoniaImg,
     imageAlt:
-      'Ejemplar de Vernonia amygdalina en sabana arbolada africana mostrando hojas aserradas y un tallo joven con la corteza pelada y la médula interna blanquecina expuesta.',
+      'Recreación ilustrativa de un ejemplar de Vernonia amygdalina en sabana arbolada africana mostrando hojas aserradas y un tallo joven con la corteza pelada y la médula interna blanquecina expuesta.',
     visualHint:
       'Observa el tallo joven pelado en el centro de la imagen: el primate descarta la corteza exterior y busca la médula interna amarga.',
     correctUseId: 'masticacion-medula',
@@ -93,7 +93,7 @@ const PLANT_SPECIMENS: PlantSpecimenCard[] = [
     primate: 'Pan troglodytes schweinfurthii',
     imageSrc: aspiliaImg,
     imageAlt:
-      'Fotografía botánica de Aspilia mossambicensis en un claro de sabana africana mostrando hojas verdes hirsutas cubiertas de pelos finos y flores amarillas.',
+      'Recreación ilustrativa de Aspilia mossambicensis en un claro de sabana africana mostrando hojas verdes hirsutas cubiertas de pelos finos y flores amarillas.',
     visualHint:
       'Fíjate en la pilosidad fina (tricomas rígidos) que recubre tallos y hojas: actúa como un cepillo físico al tragarse sin masticar.',
     correctUseId: 'deglucion-hispida',
@@ -114,7 +114,7 @@ const PLANT_SPECIMENS: PlantSpecimenCard[] = [
     primate: 'Papio hamadryas / Papio anubis',
     imageSrc: balanitesImg,
     imageAlt:
-      'Rama espinosa de Balanites aegyptiaca en sabana árida del Rift etíope con hojas coriáceas pareadas y dos frutos ovalados verdoso-dorados.',
+      'Recreación ilustrativa de una rama espinosa de Balanites aegyptiaca en sabana árida del Rift etíope con hojas coriáceas pareadas y dos frutos ovalados verdoso-dorados.',
     visualHint:
       'Observa las espinas pronunciadas y las drupas ovaladas dorado-verdosas: crecen en sabanas áridas del Rift y contienen saponinas esteroideas.',
     correctUseId: 'profilaxis-saponinas',
@@ -135,7 +135,7 @@ const PLANT_SPECIMENS: PlantSpecimenCard[] = [
     primate: 'Pan troglodytes schweinfurthii',
     imageSrc: ficusImg,
     imageAlt:
-      'Detalle macro de hojas de Ficus exasperata en un borde de bosque-sabana de Uganda mostrando nervadura prominente y textura superficial rugosa semejante a papel de lija.',
+      'Recreación ilustrativa, en detalle, de hojas de Ficus exasperata en un borde de bosque-sabana de Uganda mostrando nervadura prominente y textura superficial rugosa semejante a papel de lija.',
     visualHint:
       'Observa la textura mate sumamente rugosa y granulada de la lámina foliar: contiene depósitos de sílice con efecto abrasivo tipo lija.',
     correctUseId: 'lija-antimicrobiana',
@@ -505,12 +505,16 @@ export function TallerAutomedicacion() {
         <div className="lg:col-span-6 flex flex-col gap-3">
           <div className="flex items-baseline justify-between gap-2">
             <span className="font-mono text-xs font-semibold text-ink">
-              1. Selecciona una planta africana fotografiada
+              1. Selecciona una planta africana
             </span>
             <span className="font-mono text-[11px] text-ink-muted">
-              4 ejemplares de campo
+              4 ejemplares
             </span>
           </div>
+          <p className="font-mono text-[11px] leading-relaxed text-ink-muted m-0">
+            Las imágenes son recreaciones ilustrativas, no fotografías de campo: sirven para
+            orientarse, no para identificar la especie.
+          </p>
 
           <div
             className="grid grid-cols-1 sm:grid-cols-2 gap-3.5"

@@ -75,8 +75,9 @@ export function MetallurgyModule() {
             (derecha)
           </h3>
           <p className="font-mono text-xs text-ink-muted">
-            Pulse cualquier foco siderúrgico para consultar su contexto técnico · Clasificación
-            lingüística de Greenberg revisada
+            Pulse cualquier foco siderúrgico para consultar su contexto técnico · El punto marca la
+            fecha aproximada más antigua; la línea solo lo prolonga hasta el borde del eje y no indica
+            su duración · Clasificación lingüística de Greenberg revisada
           </p>
         </div>
 
@@ -134,7 +135,7 @@ export function MetallurgyModule() {
                 const xPos = x0 + ((s.year - minY) / (maxY - minY)) * maxW;
                 const xEnd = x0 + maxW;
                 const isSel = s.id === selectedIronId;
-                const col = s.story ? '#d95216' : '#1f5fa8';
+                const col = '#b43c0b'; // un solo color: la distinción anterior no tenía leyenda ni significado declarado
 
                 return (
                   <g
@@ -192,7 +193,7 @@ export function MetallurgyModule() {
                       className="font-mono"
                       fontSize={10.5}
                       fontWeight={isSel ? 600 : 500}
-                      fill={s.story ? '#b43c0b' : '#1f5fa8'}
+                      fill={col}
                     >
                       {s.lbl}
                     </text>

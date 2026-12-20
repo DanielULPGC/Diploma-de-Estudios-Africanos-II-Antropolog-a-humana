@@ -24,9 +24,9 @@ export function EditorialPlate({
         src: plate.src,
         alt: plate.alt,
         title: plate.title,
-        subtitle: `${plate.figLabel} · Lámina editorial (ULPGC)`,
+        subtitle: `${plate.figLabel} · Recreación ilustrativa (ULPGC)`,
         caption: plate.caption,
-        credit: 'Lámina editorial · Diploma de Estudios Africanos (ULPGC)',
+        credit: 'Recreación ilustrativa generada, no es una fotografía documental · Diploma de Estudios Africanos (ULPGC)',
       },
       opener
     );
@@ -76,6 +76,7 @@ export function EditorialPlate({
         <span className="font-medium text-ink">{plate.title}</span>
         <span aria-hidden="true">—</span>
         <span className="italic">{plate.caption}</span>
+        <span className="font-mono text-[11px] text-ink-muted">(Recreación ilustrativa, no documental.)</span>
       </figcaption>
     </figure>
   );

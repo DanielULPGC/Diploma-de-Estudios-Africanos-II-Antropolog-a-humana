@@ -37,7 +37,7 @@ export const EDITORIAL_PLATES: Record<
     figLabel: 'Fig. 2',
     title: 'Tradición escultórica en terracota y bronce a la cera perdida',
     caption:
-      'Recreación ilustrativa: no reproduce piezas concretas de las tradiciones Nok e Igbo-Ukwu, horizontes artesanales y metalúrgicos de África Occidental anteriores al siglo XI. Para las piezas reales, véanse Breunig (2014) y Shaw (1970).',
+      'No reproduce piezas concretas de las tradiciones Nok e Igbo-Ukwu, horizontes artesanales y metalúrgicos de África Occidental anteriores al siglo XI. Para las piezas reales, véanse Breunig (2014) y Shaw (1970).',
     alt: 'Recreación ilustrativa de esculturas de terracota y vasijas de bronce sobre plintos de piedra; no representa piezas reales',
     aspectClass: 'aspect-[16/9]',
   },
@@ -369,7 +369,7 @@ export const ARCH_SITES: ArchSite[] = [
     datingAndStratigraphy:
       'Más de 100 dataciones radiocarbónicas AMS y termoluminiscencia del Proyecto Nok (Goethe-Universität Frankfurt): Nok Temprano (~1500–900 a. C.), Nok Medio (~900–400 a. C., apogeo) y Nok Tardío (~400 a. C. – 1 d. C.).',
     archaeometryAndMaterial:
-      'Análisis petrográficos prueban arcillas homogéneas procedentes de fuentes compartidas a lo largo de cientos de kilómetros; hornos de reducción directa con toberas de arcilla (~700–500 a. C.) y macrorrestos de mijo perla (Pennisetum glaucum) y caupí.',
+      'Análisis petrográficos muestran arcillas homogéneas a lo largo de cientos de kilómetros, que podrían indicar fuentes o producción compartidas (otras explicaciones siguen abiertas); hornos de reducción directa con toberas de arcilla (~700–500 a. C.) y macrorrestos de mijo perla (Pennisetum glaucum) y caupí.',
     socialOrganization:
       'Red de aldeas agrícolas descentralizadas sin grandes palacios, integradas por rituales comunitarios y depósitos deliberados de terracotas en fosas ceremoniales.',
     keyReference:
