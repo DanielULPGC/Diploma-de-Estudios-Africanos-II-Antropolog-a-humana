@@ -37,8 +37,8 @@ export const EDITORIAL_PLATES: Record<
     figLabel: 'Fig. 2',
     title: 'Tradición escultórica en terracota y bronce a la cera perdida',
     caption:
-      'Horizontes artesanales y metalúrgicos de África Occidental (tradiciones Nok e Igbo-Ukwu), exponentes de especialización técnica anterior al siglo XI.',
-    alt: 'Esculturas antiguas de terracota y vasijas de bronce patinado de África Occidental sobre plintos de piedra caliza en iluminación museográfica',
+      'No reproduce piezas concretas de las tradiciones Nok e Igbo-Ukwu, horizontes artesanales y metalúrgicos de África Occidental anteriores al siglo XI. Para las piezas reales, véanse Breunig (2014) y Shaw (1970).',
+    alt: 'Recreación ilustrativa de esculturas de terracota y vasijas de bronce sobre plintos de piedra; no representa piezas reales',
     aspectClass: 'aspect-[16/9]',
   },
   kingdoms: {
@@ -256,7 +256,7 @@ export const IRON_SITES: IronSite[] = [
     lbl: '~1000 a. C.',
     story: true,
     detail:
-      'Uno de los horizontes siderúrgicos más antiguos documentados en el Sahel central, con hornos de reducción temprana independientes de la ruta fenicia mediterránea.',
+      'Uno de los horizontes siderúrgicos más antiguos propuestos en el Sahel central, con hornos de reducción temprana. Sus dataciones más antiguas y su independencia respecto de la metalurgia mediterránea siguen en debate (Alpern, 2005; Killick, 2015).',
   },
   {
     id: 'nok-iron',
@@ -283,7 +283,7 @@ export const IRON_SITES: IronSite[] = [
     lbl: '~500 a. C.',
     story: false,
     detail:
-      'Enormes montículos de escoria junto a la capital kushita evidencian producción siderúrgica estatal a gran escala en el valle del Nilo.',
+      'Enormes montículos de escoria junto a la capital kushita evidencian una producción siderúrgica a gran escala en el valle del Nilo; el grado de control real sobre ella sigue en estudio (Humphris et al., 2018).',
   },
   {
     id: 'jenne-iron',
@@ -292,7 +292,7 @@ export const IRON_SITES: IronSite[] = [
     lbl: '~250 a. C.',
     story: false,
     detail:
-      'Los herreros formaron uno de los gremios fundadores de esta aglomeración urbana del delta interior del Níger, articulando intercambio regional.',
+      'La metalurgia del hierro está presente desde los niveles más antiguos de esta aglomeración urbana del delta interior del Níger; los McIntosh interpretan a los herreros como uno de sus grupos especializados, articulados por el intercambio regional.',
   },
   {
     id: 'natal',
@@ -321,7 +321,7 @@ export const LANGUAGE_FAMILIES: LanguageFamily[] = [
   },
   {
     name: 'Afroasiática (Árabe, Hausa, Amhárico)',
-    langs: '~375 lenguas',
+    langs: '~375 lenguas (incl. Asia)',
     pct: 18,
     color: '#2f6db5',
   },
@@ -361,15 +361,15 @@ export const ARCH_SITES: ArchSite[] = [
     name: 'Cultura Nok',
     region: 'Centro de Nigeria',
     chronology: 'c. 1500 a. C. – 1 d. C.',
-    trait: 'Escultura monumental en terracota y fundición de hierro',
+    trait: 'Escultura en terracota y reducción de hierro',
     category: 'Siderurgia · Arte',
     categoryTone: 'ochre',
     kicker: 'Expediente arqueológico · Cultura Nok (Nigeria, c. 1500 a. C. – 1 d. C.)',
-    text: 'Documentada sistemáticamente por el Proyecto Nok de Fráncfort en el centro de Nigeria (con fase inicial ~1500–900 a. C. y apogeo escultórico y siderúrgico ~900–400 a. C.), la cultura Nok produjo esculturas huecas de terracota junto con fundición de hierro en hornos de chimenea, refutando la vieja tesis colonial difusionista.',
+    text: 'Documentada sistemáticamente por el Proyecto Nok de Fráncfort en el centro de Nigeria (con fase inicial ~1500–900 a. C. y apogeo escultórico y siderúrgico ~900–400 a. C.), la cultura Nok produjo esculturas huecas de terracota junto con reducción de hierro en hornos de chimenea, refutando la vieja tesis colonial difusionista.',
     datingAndStratigraphy:
       'Más de 100 dataciones radiocarbónicas AMS y termoluminiscencia del Proyecto Nok (Goethe-Universität Frankfurt): Nok Temprano (~1500–900 a. C.), Nok Medio (~900–400 a. C., apogeo) y Nok Tardío (~400 a. C. – 1 d. C.).',
     archaeometryAndMaterial:
-      'Análisis petrográficos prueban arcillas homogéneas procedentes de fuentes compartidas a lo largo de cientos de kilómetros; hornos de reducción directa con toberas de arcilla (~700–500 a. C.) y macrorrestos de mijo perla (Pennisetum glaucum) y caupí.',
+      'Análisis petrográficos muestran arcillas homogéneas a lo largo de cientos de kilómetros, que podrían indicar fuentes o producción compartidas (otras explicaciones siguen abiertas); hornos de reducción directa con toberas de arcilla (~700–500 a. C.) y macrorrestos de mijo perla (Pennisetum glaucum) y caupí.',
     socialOrganization:
       'Red de aldeas agrícolas descentralizadas sin grandes palacios, integradas por rituales comunitarios y depósitos deliberados de terracotas en fosas ceremoniales.',
     keyReference:
@@ -384,13 +384,13 @@ export const ARCH_SITES: ArchSite[] = [
     category: 'Urbanismo',
     categoryTone: 'lapis',
     kicker: 'Expediente arqueológico · Jenné-Jeno (Malí, c. 250 a. C. – 1400 d. C.)',
-    text: 'Excavada por Susan y Roderick McIntosh, esta gran aglomeración urbana del delta interior del Níger alcanzó decenas de miles de habitantes organizados en barrios especializados (herreros, alfareros, pescadores) sin indicios de palacios, murallas represivas ni tumbas reales monumentales: un ejemplo clásico de urbanismo heterárquico.',
+    text: 'Excavada por Susan y Roderick McIntosh, esta gran aglomeración urbana del delta interior del Níger alcanzó decenas de miles de habitantes organizados en barrios especializados (herreros, alfareros, pescadores) sin indicios de palacios, murallas represivas ni tumbas reales monumentales: es el caso clásico del modelo de urbanismo heterárquico propuesto por los propios McIntosh.',
     datingAndStratigraphy:
       'Cuatro fases estratigráficas fechadas por 14C desde ~250 a. C. hasta su abandono gradual hacia 1400 d. C. en favor de la cercana ciudad islámica de Djenné; tell principal de 33 ha rodeado por >65 montículos satélites.',
     archaeometryAndMaterial:
       'Escorias de hierro y cobre desde los niveles más antiguos (importado el mineral desde >50 km), arroz africano domesticado (Oryza glaberrima), cuentas de vidrio del Mediterráneo/Índico y estatuillas de terracota en contextos domésticos.',
     socialOrganization:
-      'Modelo paradigmático de heterarquía urbana: especialización corporativa en clústeres de montículos que gestionaban excedentes agrícolas, pesca y forja mediante reciprocidad ritual en lugar de coerción estatal centralizada.',
+      'Interpretación de los McIntosh (heterarquía urbana): especialización corporativa en clústeres de montículos que gestionaban excedentes agrícolas, pesca y forja mediante reciprocidad ritual en lugar de coerción estatal centralizada.',
     keyReference:
       'McIntosh, S. K. (Ed.). (1995). Excavations at Jenné-Jeno, Hambarketolo, and Kaniana; McIntosh, R. J. (2005). Ancient Middle Niger.',
   },
@@ -411,7 +411,7 @@ export const ARCH_SITES: ArchSite[] = [
     socialOrganization:
       'Autoridad político-ritual no militarizada (asociada a la tradición sagrada del Eze Nri igbo), legitimada mediante redistribución ceremonial, marfil y control de redes de intercambio hacia el Sáhara.',
     keyReference:
-      'Shaw, T. (1970). Igbo-Ukwu: An Account of Archaeological Discoveries in Eastern Nigeria. Londres: Faber & Faber.',
+      'Shaw, T. (1970). Igbo-Ukwu: An Account of Archaeological Discoveries in Eastern Nigeria. Londres: Faber & Faber; Craddock, P. T., et al. (1997). Metal sources and the bronzes from Igbo-Ukwu, Nigeria. Journal of Field Archaeology, 24(4), 405–429. https://doi.org/10.1179/jfa.1997.24.4.405',
   },
   {
     id: 'mapungubwe',
@@ -424,13 +424,13 @@ export const ARCH_SITES: ArchSite[] = [
     kicker: 'Expediente arqueológico · Mapungubwe (Sudáfrica, c. 1075–1290 d. C.)',
     text: 'En la confluencia de los ríos Shashe y Limpopo, la élite ocupó la cima de la colina (separación espacial de clase), enterrando a sus gobernantes con objetos de oro laminado como el célebre rinoceronte de oro. Constituye el precursor inmediato del Gran Zimbabue y demuestra la profunda antigüedad estatal en África Austral.',
     datingAndStratigraphy:
-      'Secuencia regional K2 (1000–1220 d. C.) → Mapungubwe (1220–1290 d. C.) calibrada por 14C y tipología de cuentas de vidrio (series Zhizo, K2 y Mapungubwe Oblate); colapso hacia 1290 ligado a cambios climáticos y desplazamiento del comercio hacia el norte.',
+      'Secuencia regional K2 (1000–1220 d. C.) → Mapungubwe (1220–1290 d. C.) calibrada por 14C y tipología de cuentas de vidrio (series Zhizo, K2 y Mapungubwe Oblate); abandono hacia 1290, que se ha relacionado con cambios climáticos y con el desplazamiento del comercio hacia el norte.',
     archaeometryAndMaterial:
-      'Láminas de oro de alta pureza martilladas sobre núcleos de madera con diminutos clavos de oro (rinoceronte, cetro y cuenco), cerámica bruñida fina, husos textiles y porcelana celadón china procedente del comercio con el litoral suajili.',
+      'Láminas de oro de alta pureza martilladas sobre núcleos de madera con diminutos clavos de oro (rinoceronte, cetro y cuenco), cerámica bruñida fina, husos textiles y gres celadón chino procedente del comercio con el litoral suajili.',
     socialOrganization:
-      'Primera sociedad estatal estratificada de África Austral: cristalización del «patrón Zimbabue» con segregación topográfica (rey sagrado en la acrópolis de arenisca, población común en el valle) y monopolio de marfil y oro.',
+      'Según Huffman (2009), primera sociedad estatal estratificada de África Austral: cristalización del «patrón Zimbabue» con segregación topográfica (rey sagrado en la acrópolis de arenisca, población común en el valle) y monopolio de marfil y oro.',
     keyReference:
-      'Huffman, T. N. (2009). Mapungubwe and Great Zimbabwe: The origin and spread of social complexity in southern Africa. Journal of Anthropological Archaeology, 28(1), 37–54.',
+      'Huffman, T. N. (2009). Mapungubwe and Great Zimbabwe: The origin and spread of social complexity in southern Africa. Journal of Anthropological Archaeology, 28(1), 37–54. https://doi.org/10.1016/j.jaa.2008.10.004',
   },
 ];
 
