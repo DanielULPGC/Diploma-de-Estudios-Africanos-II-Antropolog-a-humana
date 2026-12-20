@@ -49,10 +49,10 @@ export function MetallurgyModule() {
             hierro—, en buena parte del África subsahariana las sociedades pasaron directamente de
             la tecnología lítica a una <strong>siderurgia altamente sofisticada</strong> durante
             el primer milenio a. C. (con indicios debatidos aún más antiguos en África Central y el
-            macizo de Termit en Níger). Los hornos africanos de reducción directa alcanzaban
-            temperaturas capaces de producir acero al carbono mucho antes de la era industrial, con
-            una extraordinaria diversidad de diseños regionales todavía objeto de estudio
-            arqueometalúrgico.
+            macizo de Termit en Níger). Algunos hornos africanos de reducción directa podían producir
+            acero al carbono mucho antes de la era industrial —el alcance y el modo de esa capacidad
+            siguen en debate—, con una extraordinaria diversidad de diseños regionales todavía objeto
+            de estudio arqueometalúrgico.
           </p>
           <p>
             En paralelo, a partir de ~3000–2000 a. C., comunidades hablantes de lenguas{' '}
@@ -217,7 +217,7 @@ export function MetallurgyModule() {
               viewBox="0 0 520 282"
               className="w-full h-auto block"
               role="img"
-              aria-label="Distribución aproximada de las cuatro grandes familias lingüísticas africanas"
+              aria-label="Número aproximado de lenguas de las cuatro grandes familias lingüísticas africanas, como proporción del total"
             >
               <text
                 x={0}
@@ -278,14 +278,21 @@ export function MetallurgyModule() {
               La lingüística histórica actual (Güldemann, 2018) trata «Joisán» como agrupación areal
               de tres familias independientes (Khoe-Kwadi, Kx&apos;a y Tuu) más las aisladas hadza y
               sandawe, y señala debate sobre la unidad genealógica de Nilo-Sahariana. Las lenguas
-              bantúes forman una subrama de Níger-Congo difundida en ~4.000 años.
+              bantúes forman una subrama de Níger-Congo difundida en ~4.000 años. Fuera de estas
+              cuatro familias quedan, entre otras, el malgache (austronesio) y el afrikáans
+              (indoeuropeo).
             </div>
           </div>
         </div>
 
-        <p className="font-mono text-xs text-ink-muted">
+        <p className="font-mono text-xs text-ink-muted [overflow-wrap:anywhere]">
           Fuentes: Ehret (2002), <em>The Civilizations of Africa</em>; Holl (2020),{' '}
-          <em>The Origins of African Metallurgies</em>; Güldemann (2018); McIntosh (1999).
+          <em>The Origins of African Metallurgies</em>, https://doi.org/10.1093/acrefore/9780190854584.013.63;
+          Güldemann (2018); McIntosh (1999). Debate sobre la siderurgia temprana: Alpern (2005),
+          https://doi.org/10.1353/hia.2005.0003; Killick (2015), https://doi.org/10.1017/S0959774314001176;
+          Humphris et al. (2018), https://doi.org/10.1080/00934690.2018.1479085. Expansión bantú:
+          Grollemund et al. (2015), https://doi.org/10.1073/pnas.1503793112; Bostoen et al. (2015),
+          https://doi.org/10.1086/681436.
         </p>
       </div>
 
